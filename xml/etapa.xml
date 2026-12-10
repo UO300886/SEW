@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+
+<etapa numero="20">
+
+    <nombre>La Calahorra a Collado del Alguacil</nombre>
+
+    <fecha>2026-09-12</fecha>
+
+    <longitud unidad="km">186.8</longitud>
+
+    <tiempoGanador>4h 58m 01s</tiempoGanador>
+
+    <velocidadMedia unidad="km/h">37.61</velocidadMedia>
+
+    <desnivel unidad="m">4890</desnivel>
+
+    <salida>La Calahorra (Granada)</salida>
+
+    <meta>Collado del Alguacil (Granada)</meta>
+
+    <tipoEtapa>montaña</tipoEtapa>
+
+    <referencias>
+        <referencia>https://www.lavuelta.es/es/etapa-20</referencia>
+        <referencia>https://es.wikipedia.org/wiki/La_Calahorra</referencia>
+        <referencia>https://es.wikipedia.org/wiki/Guejar_Sierra</referencia>
+    </referencias>
+
+    <fotografias>
+        <foto>../multimedia/salida_lacalahorra.jpg</foto>
+        <foto>../multimedia/sprint_guejar_sierra.jpg</foto>
+        <foto>../multimedia/collado_alguacil_meta.jpg</foto>
+    </fotografias>
+
+    <videos>
+        <video>../multimedia/VideoEtapa.mp4</video>
+    </videos>
+
+    <podcasts>
+        <podcast>../multimedia/PodcastEtapa.mp3</podcast>
+    </podcasts>
+
+    <coordenadasSalida>
+        <longitudGeo unidad="grados">-3.087</longitudGeo>
+        <latitudGeo unidad="grados">37.179</latitudGeo>
+        <altitud unidad="m">1182</altitud>
+    </coordenadasSalida>
+
+    <coordenadasMeta>
+        <longitudGeo unidad="grados">-3.369</longitudGeo>
+        <latitudGeo unidad="grados">37.175</latitudGeo>
+        <altitud unidad="m">1884</altitud>
+    </coordenadasMeta>
+
+    <hitos>
+
+        <puerto categoria="tercera">
+            <nombre>Puerto de Los Blancares</nombre>
+            <coordenadas>
+                <longitudGeo unidad="grados">-3.375</longitudGeo>
+                <latitudGeo unidad="grados">37.251</latitudGeo>
+                <altitud unidad="m">1298</altitud>
+                <distancia unidad="km">50.7</distancia>
+            </coordenadas>
+        </puerto>
+
+        <puerto categoria="primera">
+            <nombre>Puerto de El Purche</nombre>
+            <coordenadas>
+                <longitudGeo unidad="grados">-3.474</longitudGeo>
+                <latitudGeo unidad="grados">37.136</latitudGeo>
+                <altitud unidad="m">1483</altitud>
+                <distancia unidad="km">94.3</distancia>
+            </coordenadas>
+        </puerto>
+
+        <puerto categoria="primera">
+            <nombre>Puerto de El Purche (2º paso)</nombre>
+            <coordenadas>
+                <longitudGeo unidad="grados">-3.474</longitudGeo>
+                <latitudGeo unidad="grados">37.136</latitudGeo>
+                <altitud unidad="m">1483</altitud>
+                <distancia unidad="km">125.5</distancia>
+            </coordenadas>
+        </puerto>
+
+        <puerto categoria="primera">
+            <nombre>Puerto de El Duque</nombre>
+            <coordenadas>
+                <longitudGeo unidad="grados">-3.431</longitudGeo>
+                <latitudGeo unidad="grados">37.135</latitudGeo>
+                <altitud unidad="m">1674</altitud>
+                <distancia unidad="km">155.4</distancia>
+            </coordenadas>
+        </puerto>
+
+        <puerto categoria="especial">
+            <nombre>Collado del Alguacil</nombre>
+            <coordenadas>
+                <longitudGeo unidad="grados">-3.369</longitudGeo>
+                <latitudGeo unidad="grados">37.175</latitudGeo>
+                <altitud unidad="m">1884</altitud>
+                <distancia unidad="km">186.8</distancia>
+            </coordenadas>
+        </puerto>
+
+        <sprint tipo="intermedio">
+            <nombre>Güéjar Sierra</nombre>
+            <coordenadas>
+                <longitudGeo unidad="grados">-3.438</longitudGeo>
+                <latitudGeo unidad="grados">37.158</latitudGeo>
+                <altitud unidad="m">1067</altitud>
+                <distancia unidad="km">144.0</distancia>
+            </coordenadas>
+        </sprint>
+
+    </hitos>
+
+    <puntosAnonimos>
+
+        <punto nombre="P1">
+            <longitudGeo unidad="grados">-3.166</longitudGeo>
+            <latitudGeo unidad="grados">37.175</latitudGeo>
+            <altitud unidad="m">1247</altitud>
+            <distancia unidad="km">8.7</distancia>
+        </punto>
+
+        <punto nombre="P2">
+            <longitudGeo unidad="grados">-3.121</longitudGeo>
+            <latitudGeo unidad="grados">37.286</latitudGeo>
+            <altitud unidad="m">937</altitud>
+            <distancia unidad="km">22.5</distancia>
+        </punto>
+
+        <punto nombre="P3">
+            <longitudGeo unidad="grados">-3.173</longitudGeo>
+            <latitudGeo unidad="grados">37.320</latitudGeo>
+            <altitud unidad="m">915</altitud>
+            <distancia unidad="km">28.8</distancia>
+        </punto>
+
+        <punto nombre="P4">
+            <longitudGeo unidad="grados">-3.220</longitudGeo>
+            <latitudGeo unidad="grados">37.293</latitudGeo>
+            <altitud unidad="m">997</altitud>
+            <distancia unidad="km">34.4</distancia>
+        </punto>
+
+        <punto nombre="P5">
+            <longitudGeo unidad="grados">-3.528</longitudGeo>
+            <latitudGeo unidad="grados">37.157</latitudGeo>
+            <altitud unidad="m">740</altitud>
+            <distancia unidad="km">72.5</distancia>
+        </punto>
+
+        <punto nombre="P6">
+            <longitudGeo unidad="grados">-3.590</longitudGeo>
+            <latitudGeo unidad="grados">37.167</latitudGeo>
+            <altitud unidad="m">681</altitud>
+            <distancia unidad="km">78.5</distancia>
+        </punto>
+
+        <punto nombre="P7">
+            <longitudGeo unidad="grados">-3.545</longitudGeo>
+            <latitudGeo unidad="grados">37.132</latitudGeo>
+            <altitud unidad="m">812</altitud>
+            <distancia unidad="km">85.1</distancia>
+        </punto>
+
+        <punto nombre="P8">
+            <longitudGeo unidad="grados">-3.488</longitudGeo>
+            <latitudGeo unidad="grados">37.142</latitudGeo>
+            <altitud unidad="m">1303</altitud>
+            <distancia unidad="km">97.6</distancia>
+        </punto>
+
+        <punto nombre="P9">
+            <longitudGeo unidad="grados">-3.479</longitudGeo>
+            <latitudGeo unidad="grados">37.153</latitudGeo>
+            <altitud unidad="m">1152</altitud>
+            <distancia unidad="km">99.5</distancia>
+        </punto>
+
+        <punto nombre="P10">
+            <longitudGeo unidad="grados">-3.519</longitudGeo>
+            <latitudGeo unidad="grados">37.160</latitudGeo>
+            <altitud unidad="m">850</altitud>
+            <distancia unidad="km">104.4</distancia>
+        </punto>
+
+        <punto nombre="P11">
+            <longitudGeo unidad="grados">-3.586</longitudGeo>
+            <latitudGeo unidad="grados">37.156</latitudGeo>
+            <altitud unidad="m">695</altitud>
+            <distancia unidad="km">111.1</distancia>
+        </punto>
+
+        <punto nombre="P12">
+            <longitudGeo unidad="grados">-3.531</longitudGeo>
+            <latitudGeo unidad="grados">37.130</latitudGeo>
+            <altitud unidad="m">871</altitud>
+            <distancia unidad="km">118.1</distancia>
+        </punto>
+
+        <punto nombre="P13">
+            <longitudGeo unidad="grados">-3.508</longitudGeo>
+            <latitudGeo unidad="grados">37.162</latitudGeo>
+            <altitud unidad="m">770</altitud>
+            <distancia unidad="km">136.5</distancia>
+        </punto>
+
+        <punto nombre="P14">
+            <longitudGeo unidad="grados">-3.467</longitudGeo>
+            <latitudGeo unidad="grados">37.163</latitudGeo>
+            <altitud unidad="m">994</altitud>
+            <distancia unidad="km">141.4</distancia>
+        </punto>
+
+        <punto nombre="P15">
+            <longitudGeo unidad="grados">-3.415</longitudGeo>
+            <latitudGeo unidad="grados">37.150</latitudGeo>
+            <altitud unidad="m">1033</altitud>
+            <distancia unidad="km">147.4</distancia>
+        </punto>
+
+        <punto nombre="P16">
+            <longitudGeo unidad="grados">-3.401</longitudGeo>
+            <latitudGeo unidad="grados">37.131</latitudGeo>
+            <altitud unidad="m">1370</altitud>
+            <distancia unidad="km">151.4</distancia>
+        </punto>
+
+        <punto nombre="P17">
+            <longitudGeo unidad="grados">-3.483</longitudGeo>
+            <latitudGeo unidad="grados">37.139</latitudGeo>
+            <altitud unidad="m">1339</altitud>
+            <distancia unidad="km">162.2</distancia>
+        </punto>
+
+        <punto nombre="P18">
+            <longitudGeo unidad="grados">-3.479</longitudGeo>
+            <latitudGeo unidad="grados">37.153</latitudGeo>
+            <altitud unidad="m">1154</altitud>
+            <distancia unidad="km">164.7</distancia>
+        </punto>
+
+        <punto nombre="P19">
+            <longitudGeo unidad="grados">-3.508</longitudGeo>
+            <latitudGeo unidad="grados">37.162</latitudGeo>
+            <altitud unidad="m">769</altitud>
+            <distancia unidad="km">170.5</distancia>
+        </punto>
+
+        <punto nombre="P20">
+            <longitudGeo unidad="grados">-3.415</longitudGeo>
+            <latitudGeo unidad="grados">37.154</latitudGeo>
+            <altitud unidad="m">1244</altitud>
+            <distancia unidad="km">181.1</distancia>
+        </punto>
+
+    </puntosAnonimos>
+
+    <clasificacionEtapa>
+        <ciclista puesto="1">Mikel Landa</ciclista>
+        <ciclista puesto="2" diferencia="+00:47">Tobias Halland Johannessen</ciclista>
+        <ciclista puesto="3" diferencia="+01:27">Ramses Debruyne</ciclista>
+    </clasificacionEtapa>
+
+    <clasificacionGeneral>
+        <ciclista puesto="1">Enric Mas</ciclista>
+        <ciclista puesto="2" diferencia="+02:15">Primoz Roglic</ciclista>
+        <ciclista puesto="3" diferencia="+02:44">Felix Gall</ciclista>
+    </clasificacionGeneral>
+
+    <clasificacionEquipos>
+        <equipo puesto="1">Decathlon CMA CGM Team</equipo>
+        <equipo puesto="2" diferencia="+39:01">XDS Astana Team</equipo>
+        <equipo puesto="3" diferencia="+57:36">Bahrain Victorious</equipo>
+    </clasificacionEquipos>
+
+</etapa>

@@ -1,0 +1,156 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="Pelayo Mayordomo González" />
+    <meta name="description" content="Documento ayuda.html del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace al favicon-->
+    <link rel="icon" href="multimedia/favicon.png" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ayuda.html  -->
+    <header>
+        <h1><a href="index.html" title="Página de inicio del proyecto LaVuelta2026">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio del proyecto LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Datos personales y trayectoria del ciclista asignado">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo del ciclista asignado">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa 20 de La Vuelta 2026">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la etapa y generales de la carrera">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" aria-current="page" title="Ayuda sobre el contenido y la funcionalidad del sitio">Ayuda</a>
+        </nav>        
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona privada de administración de la base de datos">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>&gt;&gt;</li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+    
+    <main>
+    <h2>Ayuda</h2>
+
+    <section>
+        <h3>Inicio</h3>
+        <p>Esta página recibe a los visitantes con un carrusel de cinco fotografías de La Vuelta 2026 obtenidas del servicio web de Flickr, 
+            que cambian automáticamente cada tres segundos. Debajo del carrusel aparece la sección "Noticias", 
+            con los últimos titulares sobre la carrera y el equipo Pinarello-Q36.5 Pro Cycling Team obtenidos del servicio web TheNewsApi: 
+            de cada noticia se muestran su titular, su entradilla y un enlace a la fuente original.</p>
+    </section>
+
+    <section>
+        <h3>Ciclista</h3>
+        <p>La página "Ciclista" presenta al corredor asignado para este proyecto, David González López, 
+            del equipo Pinarello-Q36.5 Pro Cycling Team. Aquí encontrarás sus datos personales, 
+            como la fecha y el lugar de nacimiento, un resumen de su trayectoria en los equipos en los que ha competido 
+            y los resultados más destacados de su temporada 2025. Si quieres saber más sobre el equipo al que pertenece, 
+            puedes consultar la página "Equipo" desde el menú de navegación.</p>
+    </section>
+
+    <section>
+        <h3>Equipo</h3>
+        <p>Esta página ofrece información del equipo del ciclista asignado, 
+            generada dinámicamente (nombre, código UCI, país, director y categoría, con un enlace a su ficha oficial en la web de La Vuelta), 
+            seguida de una tarjeta por corredor: nombre, icono, dorsal, fecha de nacimiento y nacionalidad.</p>
+    </section>
+
+    <section>
+        <h3>Etapa</h3>
+        <p>Esta página muestra la información de la etapa 20, de La Calahorra a Collado del Alguacil. 
+            Para verla debes pulsar el botón de selección de archivo y elegir en tu equipo el archivo "etapaEsquema.xml", 
+            al cargarlo desaparece el selector y se muestran el título de la etapa, sus datos generales (longitud, desnivel, tiempo del ganador y coordenadas de salida y meta) con enlaces de referencia, 
+            las clasificaciones de la etapa, general y por equipos, las fotografías, el vídeo y el podcast, el perfil de altimetría 
+            y, al final, un mapa dinámico con el recorrido de la etapa y un marcador en el punto de salida.</p>
+    </section>
+
+    <section>
+        <h3>Meteorología</h3>
+        <p>Esta página ofrece información sobre la ciudad de salida de la etapa (nombre, país, gentilicio, población y coordenadas de un punto central) 
+            y el tiempo meteorológico del día actual en La Calahorra, obtenido del servicio web OpenWeatherMap: 
+            icono del tiempo, temperatura, sensación térmica, humedad, presión atmosférica, velocidad y dirección del viento, 
+            y horas de salida y puesta del sol.</p>
+    </section>
+
+    <section>
+        <h3>Clasificaciones</h3>
+        <p>Esta página muestra las clasificaciones oficiales de La Vuelta 2026 tras la última etapa registrada en la base de datos del proyecto, 
+            que es la etapa 20, de La Calahorra a Collado del Alguacil. Se presentan tres clasificaciones: la de la etapa, 
+            la general individual, que tiene en cuenta las bonificaciones y penalizaciones y excluye a los corredores que han abandonado, 
+            y la general por equipos, que suma en cada etapa los tres mejores tiempos de los corredores de cada equipo. 
+            Cada clasificación indica la posición, el dorsal, el ciclista, su nacionalidad, su equipo y su tiempo. 
+            El título de la página recoge la salida, la llegada y la fecha de la etapa.</p>
+    </section>
+
+    <section>
+        <h3>Juegos</h3>
+        <p>Esta página ofrece un cuestionario de 10 preguntas sobre la etapa 20 de La Vuelta 2026, 
+            que une La Calahorra con Collado del Alguacil. 
+            Las preguntas tratan sobre la información de la etapa: número, fecha, lugares de salida y llegada, tipo de etapa, hitos del recorrido y altimetría. 
+            Para responder puedes usar distintos tipos de campos, como opciones, listas desplegables, casillas, deslizadores, fechas y texto libre. 
+            Si necesitas los datos, consulta antes la página "Etapa", donde encontrarás toda la información necesaria. 
+            Al pulsar "Enviar respuestas" se muestra, debajo del formulario, un mensaje con el número de preguntas acertadas.</p>
+    </section>
+
+    <section>
+        <h3>Admin</h3>
+        <p>El enlace "Admin", situado junto al buscador, da acceso a la zona privada de administración de la base de datos de LaVuelta2026, 
+            protegida con usuario y contraseña. Una vez iniciada la sesión se puede crear, borrar o reinicializar la base de datos, 
+            cargar las etapas (CSV), los equipos y corredores (JSON) y los abandonos (XML), obtener las clasificaciones de las etapas 
+            desde la web oficial de La Vuelta indicando el número de etapa y cerrar la sesión. 
+            Los mensajes con el resultado de cada operación aparecen en la parte inferior de la página.</p>
+    </section>
+
+    <section>
+        <h3>Ayuda</h3>
+        <p>Esta sección reúne la ayuda del proyecto LaVuelta2026. 
+            Aquí encontrarás una breve explicación de qué información ofrece cada una de las páginas del menú de navegación situado en la parte superior, 
+            para que puedas localizar rápidamente lo que buscas: 
+            los datos del ciclista y su equipo, la información de la etapa, la previsión meteorológica, las clasificaciones, el juego de preguntas sobre la etapa, 
+            o volver en cualquier momento a la página de inicio. 
+            Además, todas las páginas incluyen un buscador junto a la cabecera (pulsa la lupa o Intro para buscar un texto, que se resaltará en amarillo), 
+            el enlace "Admin" a la zona privada de administración 
+            y, en tablet y móvil, un botón "☰" junto al título que despliega el menú de navegación.</p>
+    </section>
+    </main>
+
+    <footer>
+        <p>Pelayo Mayordomo González</p>
+        <address>
+            <a href="mailto:UO300886@uniovi.es">UO300886@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

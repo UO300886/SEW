@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="640" height="332.8" viewBox="0 0 1000 520">
+  <rect x="0" y="0" width="1000" height="520" fill="white" stroke-width="0" stroke="none" />
+  <text x="92" y="449.0" font-family="Arial, Helvetica, sans-serif" font-size="12" style="fill:#666666; text-anchor:end;">600</text>
+  <text x="92" y="424.71" font-family="Arial, Helvetica, sans-serif" font-size="12" style="fill:#666666; text-anchor:end;">800</text>
+  <text x="92" y="400.43" font-family="Arial, Helvetica, sans-serif" font-size="12" style="fill:#666666; text-anchor:end;">1000</text>
+  <text x="92" y="376.14" font-family="Arial, Helvetica, sans-serif" font-size="12" style="fill:#666666; text-anchor:end;">1200</text>
+  <text x="92" y="351.86" font-family="Arial, Helvetica, sans-serif" font-size="12" style="fill:#666666; text-anchor:end;">1400</text>
+  <text x="92" y="327.57" font-family="Arial, Helvetica, sans-serif" font-size="12" style="fill:#666666; text-anchor:end;">1600</text>
+  <text x="92" y="303.29" font-family="Arial, Helvetica, sans-serif" font-size="12" style="fill:#666666; text-anchor:end;">1800</text>
+  <text x="92" y="279.0" font-family="Arial, Helvetica, sans-serif" font-size="12" style="fill:#666666; text-anchor:end;">2000</text>
+  <polyline points="100.00,445.00 100.00,374.33 137.26,366.44 196.36,404.08 223.34,406.75 247.32,396.79 317.13,360.24 410.49,428.00 436.19,435.16 464.45,419.26 503.85,337.78 517.99,359.64 526.12,377.97 547.11,414.64 575.80,433.46 605.78,412.09 637.47,337.78 684.58,424.36 705.57,397.16 716.70,388.29 731.26,392.42 748.39,351.50 765.52,314.59 794.65,355.26 805.35,377.73 830.19,424.48 875.59,366.80 900.00,289.09 900.00,445.00" stroke="#e63b1f" stroke-width="1" fill="#e63b1f" />
+  <polyline points="223.34,445.00 223.34,406.75 247.32,396.79 317.13,360.24 317.13,445.00" stroke="#a52d17" stroke-width="1" fill="#a52d17" />
+  <polyline points="436.19,445.00 436.19,435.16 464.45,419.26 503.85,337.78 503.85,445.00" stroke="#a52d17" stroke-width="1" fill="#a52d17" />
+  <polyline points="575.80,445.00 575.80,433.46 605.78,412.09 637.47,337.78 637.47,445.00" stroke="#a52d17" stroke-width="1" fill="#a52d17" />
+  <polyline points="731.26,445.00 731.26,392.42 748.39,351.50 765.52,314.59 765.52,445.00" stroke="#a52d17" stroke-width="1" fill="#a52d17" />
+  <polyline points="830.19,445.00 830.19,424.48 875.59,366.80 900.00,289.09 900.00,445.00" stroke="#a52d17" stroke-width="1" fill="#a52d17" />
+  <defs>
+    <clipPath id="perfil">
+      <polygon points="100.00,445.00 100.00,374.33 137.26,366.44 196.36,404.08 223.34,406.75 247.32,396.79 317.13,360.24 410.49,428.00 436.19,435.16 464.45,419.26 503.85,337.78 517.99,359.64 526.12,377.97 547.11,414.64 575.80,433.46 605.78,412.09 637.47,337.78 684.58,424.36 705.57,397.16 716.70,388.29 731.26,392.42 748.39,351.50 765.52,314.59 794.65,355.26 805.35,377.73 830.19,424.48 875.59,366.80 900.00,289.09 900.00,445.00" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#perfil)">
+    <line x1="100" y1="420.71" x2="900" y2="420.71" stroke="#5c1409" stroke-width="0.8" stroke-opacity="0.45" />
+    <line x1="100" y1="396.43" x2="900" y2="396.43" stroke="#5c1409" stroke-width="0.8" stroke-opacity="0.45" />
+    <line x1="100" y1="372.14" x2="900" y2="372.14" stroke="#5c1409" stroke-width="0.8" stroke-opacity="0.45" />
+    <line x1="100" y1="347.86" x2="900" y2="347.86" stroke="#5c1409" stroke-width="0.8" stroke-opacity="0.45" />
+    <line x1="100" y1="323.57" x2="900" y2="323.57" stroke="#5c1409" stroke-width="0.8" stroke-opacity="0.45" />
+    <line x1="100" y1="299.29" x2="900" y2="299.29" stroke="#5c1409" stroke-width="0.8" stroke-opacity="0.45" />
+  </g>
+  <line x1="100.0" y1="265" x2="100.0" y2="445" stroke="#222222" stroke-width="1" stroke-opacity="1" />
+  <path d="M 83.0,225 H 117.0 V 249.0 Q 117.0,265 100.0,265 Q 83.0,265 83.0,249.0 Z" fill="#5bc0e6" />
+  <text x="100.0" y="249.8" font-family="Arial, Helvetica, sans-serif" font-size="22" style="fill:white; font-weight:bold; text-anchor:middle;">S</text>
+  <text x="100.0" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" style="fill:#111111; font-weight:bold; text-anchor:middle;">0</text>
+  <line x1="317.13" y1="265" x2="317.13" y2="445" stroke="#222222" stroke-width="1" stroke-opacity="1" />
+  <path d="M 300.13,225 H 334.13 V 249.0 Q 334.13,265 317.13,265 Q 300.13,265 300.13,249.0 Z" fill="#c27fc4" />
+  <text x="317.13" y="249.8" font-family="Arial, Helvetica, sans-serif" font-size="22" style="fill:white; font-weight:bold; text-anchor:middle;">3</text>
+  <text x="294.73" y="217" font-family="Arial, Helvetica, sans-serif" font-size="16" transform="rotate(-90 294.73 217)"><tspan x="294.73" style="fill:#111111; font-weight:bold;">Puerto de Los</tspan><tspan x="294.73" style="fill:#111111; font-weight:bold;" dy="18.4">Blancares</tspan><tspan style="fill:#666666;" dx="4.8">/ 1.298 m</tspan></text>
+  <text x="317.13" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" style="fill:#111111; font-weight:bold; text-anchor:middle;">50,7</text>
+  <line x1="503.85" y1="265" x2="503.85" y2="445" stroke="#222222" stroke-width="1" stroke-opacity="1" />
+  <path d="M 486.85,225 H 520.85 V 249.0 Q 520.85,265 503.85,265 Q 486.85,265 486.85,249.0 Z" fill="#c27fc4" />
+  <text x="503.85" y="249.8" font-family="Arial, Helvetica, sans-serif" font-size="22" style="fill:white; font-weight:bold; text-anchor:middle;">1</text>
+  <text x="481.45" y="217" font-family="Arial, Helvetica, sans-serif" font-size="16" transform="rotate(-90 481.45 217)"><tspan x="481.45" style="fill:#111111; font-weight:bold;">Puerto de El</tspan><tspan x="481.45" style="fill:#111111; font-weight:bold;" dy="18.4">Purche</tspan><tspan style="fill:#666666;" dx="4.8">/ 1.483 m</tspan></text>
+  <text x="503.85" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" style="fill:#111111; font-weight:bold; text-anchor:middle;">94,3</text>
+  <line x1="637.47" y1="265" x2="637.47" y2="445" stroke="#222222" stroke-width="1" stroke-opacity="1" />
+  <path d="M 620.47,225 H 654.47 V 249.0 Q 654.47,265 637.47,265 Q 620.47,265 620.47,249.0 Z" fill="#c27fc4" />
+  <text x="637.47" y="249.8" font-family="Arial, Helvetica, sans-serif" font-size="22" style="fill:white; font-weight:bold; text-anchor:middle;">1</text>
+  <text x="615.07" y="217" font-family="Arial, Helvetica, sans-serif" font-size="16" transform="rotate(-90 615.07 217)"><tspan x="615.07" style="fill:#111111; font-weight:bold;">Puerto de El</tspan><tspan x="615.07" style="fill:#111111; font-weight:bold;" dy="18.4">Purche (2º paso)</tspan><tspan style="fill:#666666;" dx="4.8">/ 1.483 m</tspan></text>
+  <text x="637.47" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" style="fill:#111111; font-weight:bold; text-anchor:middle;">125,5</text>
+  <line x1="716.7" y1="265" x2="716.7" y2="445" stroke="#222222" stroke-width="1" stroke-opacity="1" />
+  <path d="M 699.7,225 H 733.7 V 249.0 Q 733.7,265 716.7,265 Q 699.7,265 699.7,249.0 Z" fill="#dfe78f" />
+  <text x="716.7" y="249.8" font-family="Arial, Helvetica, sans-serif" font-size="17" style="fill:#111111; font-weight:bold; text-anchor:middle;">SP</text>
+  <text x="712.7" y="217" font-family="Arial, Helvetica, sans-serif" font-size="16" transform="rotate(-90 712.7 217)"><tspan x="712.7" style="fill:#111111; font-weight:bold;">Güéjar Sierra</tspan><tspan style="fill:#666666;" dx="4.8">/ 1.067 m</tspan></text>
+  <text x="716.7" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" style="fill:#111111; font-weight:bold; text-anchor:middle;">144</text>
+  <line x1="765.52" y1="265" x2="765.52" y2="445" stroke="#222222" stroke-width="1" stroke-opacity="1" />
+  <path d="M 748.52,225 H 782.52 V 249.0 Q 782.52,265 765.52,265 Q 748.52,265 748.52,249.0 Z" fill="#c27fc4" />
+  <text x="765.52" y="249.8" font-family="Arial, Helvetica, sans-serif" font-size="22" style="fill:white; font-weight:bold; text-anchor:middle;">1</text>
+  <text x="743.12" y="217" font-family="Arial, Helvetica, sans-serif" font-size="16" transform="rotate(-90 743.12 217)"><tspan x="743.12" style="fill:#111111; font-weight:bold;">Puerto de El</tspan><tspan x="743.12" style="fill:#111111; font-weight:bold;" dy="18.4">Duque</tspan><tspan style="fill:#666666;" dx="4.8">/ 1.674 m</tspan></text>
+  <text x="765.52" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" style="fill:#111111; font-weight:bold; text-anchor:middle;">155,4</text>
+  <line x1="900.0" y1="265" x2="900.0" y2="445" stroke="#222222" stroke-width="1" stroke-opacity="1" />
+  <path d="M 883.0,225 H 917.0 V 249.0 Q 917.0,265 900.0,265 Q 883.0,265 883.0,249.0 Z" fill="#e63b1f" />
+  <rect x="883.0" y="218.2" width="6.8" height="6.8" fill="#e63b1f" stroke-width="0.8" stroke="#e63b1f" />
+  <rect x="889.8" y="218.2" width="6.8" height="6.8" fill="white" stroke-width="0.8" stroke="#e63b1f" />
+  <rect x="896.6" y="218.2" width="6.8" height="6.8" fill="#e63b1f" stroke-width="0.8" stroke="#e63b1f" />
+  <rect x="903.4" y="218.2" width="6.8" height="6.8" fill="white" stroke-width="0.8" stroke="#e63b1f" />
+  <rect x="910.2" y="218.2" width="6.8" height="6.8" fill="#e63b1f" stroke-width="0.8" stroke="#e63b1f" />
+  <text x="900.0" y="249.8" font-family="Arial, Helvetica, sans-serif" font-size="22" style="fill:white; font-weight:bold; text-anchor:middle;">M</text>
+  <path d="M 883.0,173 H 917.0 V 197.0 Q 917.0,213 900.0,213 Q 883.0,213 883.0,197.0 Z" fill="#8e4a9e" />
+  <text x="900.0" y="197.8" font-family="Arial, Helvetica, sans-serif" font-size="22" style="fill:white; font-weight:bold; text-anchor:middle;">E</text>
+  <text x="900.0" y="466" font-family="Arial, Helvetica, sans-serif" font-size="14" style="fill:#111111; font-weight:bold; text-anchor:middle;">186,8 km</text>
+  <text x="22" y="445" font-family="Arial, Helvetica, sans-serif" font-size="20" transform="rotate(-90 22 445)"><tspan x="22" style="fill:#111111; font-weight:bold;">LA CALAHORRA</tspan><tspan x="22" style="fill:#111111; font-weight:bold;" dy="23.0">(GRANADA)</tspan><tspan style="fill:#666666;" dx="6.0">/ 1.182 m</tspan></text>
+  <text x="940" y="445" font-family="Arial, Helvetica, sans-serif" font-size="20" transform="rotate(-90 940 445)"><tspan x="940" style="fill:#111111; font-weight:bold;">COLLADO DEL ALGUACIL</tspan><tspan x="940" style="fill:#111111; font-weight:bold;" dy="23.0">(GRANADA)</tspan><tspan style="fill:#666666;" dx="6.0">/ 1.884 m</tspan></text>
+  <text x="500.0" y="498" font-family="Arial, Helvetica, sans-serif" font-size="18" style="text-anchor:middle;"><tspan style="font-weight:bold;">Desnivel positivo:</tspan><tspan style="font-weight:normal;" dx="5.4">4.890 m</tspan></text>
+</svg>

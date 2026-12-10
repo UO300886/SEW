@@ -1,0 +1,397 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>La Calahorra (Granada)</name>
+      <description>Salida de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.087,37.179,1182</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de Los Blancares</name>
+      <description>Puerto de montana, categoria tercera, km 50.7</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.375,37.251,1298</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de El Purche</name>
+      <description>Puerto de montana, categoria primera, km 94.3</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.474,37.136,1483</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de El Purche (2º paso)</name>
+      <description>Puerto de montana, categoria primera, km 125.5</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.474,37.136,1483</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de El Duque</name>
+      <description>Puerto de montana, categoria primera, km 155.4</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.431,37.135,1674</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Güéjar Sierra</name>
+      <description>Sprint intermedio, km 144.0</description>
+      <Style>
+        <IconStyle>
+          <color>ffff0000</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.438,37.158,1067</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P1</name>
+      <description>Punto anonimo del recorrido, km 8.7</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.166,37.175,1247</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P2</name>
+      <description>Punto anonimo del recorrido, km 22.5</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.121,37.286,937</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P3</name>
+      <description>Punto anonimo del recorrido, km 28.8</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.173,37.320,915</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P4</name>
+      <description>Punto anonimo del recorrido, km 34.4</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.220,37.293,997</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P5</name>
+      <description>Punto anonimo del recorrido, km 72.5</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.528,37.157,740</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P6</name>
+      <description>Punto anonimo del recorrido, km 78.5</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.590,37.167,681</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P7</name>
+      <description>Punto anonimo del recorrido, km 85.1</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.545,37.132,812</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P8</name>
+      <description>Punto anonimo del recorrido, km 97.6</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.488,37.142,1303</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P9</name>
+      <description>Punto anonimo del recorrido, km 99.5</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.479,37.153,1152</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P10</name>
+      <description>Punto anonimo del recorrido, km 104.4</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.519,37.160,850</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P11</name>
+      <description>Punto anonimo del recorrido, km 111.1</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.586,37.156,695</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P12</name>
+      <description>Punto anonimo del recorrido, km 118.1</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.531,37.130,871</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P13</name>
+      <description>Punto anonimo del recorrido, km 136.5</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.508,37.162,770</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P14</name>
+      <description>Punto anonimo del recorrido, km 141.4</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.467,37.163,994</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P15</name>
+      <description>Punto anonimo del recorrido, km 147.4</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.415,37.150,1033</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P16</name>
+      <description>Punto anonimo del recorrido, km 151.4</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.401,37.131,1370</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P17</name>
+      <description>Punto anonimo del recorrido, km 162.2</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.483,37.139,1339</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P18</name>
+      <description>Punto anonimo del recorrido, km 164.7</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.479,37.153,1154</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P19</name>
+      <description>Punto anonimo del recorrido, km 170.5</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.508,37.162,769</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>P20</name>
+      <description>Punto anonimo del recorrido, km 181.1</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.415,37.154,1244</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Collado del Alguacil (Granada)</name>
+      <description>Meta de la etapa (final en alto, puerto categoria especial)</description>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-3.369,37.175,1884</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Recorrido etapa 20</name>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>1</tessellate>
+        <coordinates>-3.087,37.179,1182
+-3.166,37.175,1247
+-3.121,37.286,937
+-3.173,37.320,915
+-3.220,37.293,997
+-3.375,37.251,1298
+-3.528,37.157,740
+-3.590,37.167,681
+-3.545,37.132,812
+-3.474,37.136,1483
+-3.488,37.142,1303
+-3.479,37.153,1152
+-3.519,37.160,850
+-3.586,37.156,695
+-3.531,37.130,871
+-3.474,37.136,1483
+-3.508,37.162,770
+-3.467,37.163,994
+-3.438,37.158,1067
+-3.415,37.150,1033
+-3.401,37.131,1370
+-3.431,37.135,1674
+-3.483,37.139,1339
+-3.479,37.153,1154
+-3.508,37.162,769
+-3.415,37.154,1244
+-3.369,37.175,1884</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </LineString>
+      <Style>
+        <LineStyle>
+          <color>ff1d3f6b</color>
+          <width>4</width>
+        </LineStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>

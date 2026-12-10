@@ -1,0 +1,123 @@
+/* ***************************************/
+/*             LaVuelta2026              */
+/*          Estilos generales            */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Pelayo Mayordomo González */
+/*  Correo electrónico (uniovi): UO300886@uniovi.es */
+/*  Grupo de laboratorio: L4                 */
+/* ***************************************/
+
+
+/* Especificidad: 0,0,1 */
+body {
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+/* Gama cromática y análisis de contraste
+   Color principal (código hexadecimal): #004D3D
+     - Contraste de 9.86:1 (AAA) con color blanco     
+     - Contraste de 7.17:1 (AAA) con color secundario
+   Color secundario (código hexadecimal): #DEDEBA
+     - Contraste de 15.26:1 (AAA) con color negro
+     - Contraste de 7.17:1 (AAA) con color principal
+   Color blanco (código hexadecimal): #FFFFFF
+   Color negro (código hexadecimal): #000000
+*/
+/* Especificidad: 0,1,0 */
+:root {
+    --color-principal: #004D3D;
+    --color-secundario: #DEDEBA;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+/* Especificidad: 0,0,1 */
+body {
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* Especificidad: 001, 001 */
+header, footer {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+/* Especificidad: 002, 002 */
+header a, footer a { 
+    color: var(--color-blanco); /*ADVERTENCIA: color de fondo heredado de header y footer --color-principal */ 
+    text-decoration-line: none;
+}
+
+/* Especificidad: 0,0,1 (cada selector del grupo) */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-principal); /*ADVERTENCIA: color de fondo heredado de header y footer --color-principal */
+}
+
+/* Especificidad: 0,0,2 */
+header h1 {
+    color: var(--color-blanco); /*ADVERTENCIA: color de fondo heredado de header y footer --color-principal */
+}
+
+/* Especificidad: 0,0,1 */
+th {
+    background-color: var(--color-secundario);
+    color: var(--color-negro);
+}
+
+/* Especificidad: 0,1,2*/
+nav a[aria-current="page"] {
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    font-weight: bold;
+}
+
+/* Especificidad: 0,0,4 */
+div:has(search) + nav ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 0.85em;
+}
+
+/* Especificidad: 0,0,5 */
+div:has(search) + nav ol > li {
+    display: inline;
+}
+
+/* Especificidad: 0,1,5 */
+div:has(search) + nav ol > li:last-child {
+    font-weight: bold;
+}
+
+/* Especificidad: 0,1,4 */
+section:has(picture) ul li:first-child {
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+/* Especificidad: 0,1,4 */
+section:has(picture) ul li:nth-child(3) {
+    font-size: 1.3em;
+}
+
+/* Especificidad: 0,1,4 */
+section:has(picture) ul li:nth-child(4) {
+    font-weight: bold;
+}
+
+/* Especificidad: 0,0,2
+   Quita el borde nativo del campo del buscador, el
+   borde visible lo aporta el contenedor <search> en layout.css. */
+input[type="search"] {
+    border: none;
+}
+
+/* Especificidad: 0,0,1 */
+mark {
+    background-color: #FFEB3B;
+    color: var(--color-negro);
+}
+

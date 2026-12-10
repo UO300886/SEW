@@ -1,0 +1,178 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Juegos</title>
+
+    <meta name="author" content="Pelayo Mayordomo González" />
+    <meta name="description" content="Documento juegos.html del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace al favicon-->
+    <link rel="icon" href="multimedia/favicon.png" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+
+    <!--Enlace al script de la clase Formulario-->
+    <script src="js/formulario.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de juegos.html  -->
+    <header>
+        <h1><a href="index.html" title="Página de inicio del proyecto LaVuelta2026">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio del proyecto LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Datos personales y trayectoria del ciclista asignado">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo del ciclista asignado">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa 20 de La Vuelta 2026">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la etapa y generales de la carrera">Clasificaciones</a>
+            <a href="juegos.html" aria-current="page" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el contenido y la funcionalidad del sitio">Ayuda</a>
+        </nav>        
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona privada de administración de la base de datos">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>&gt;&gt;</li>
+            <li>Juegos</li>
+        </ol>
+    </nav>
+
+    <main>
+    <h2>Juegos</h2>
+
+    <h3>¿Conoces la etapa?</h3>
+    <p>Pon a prueba lo que sabes sobre la etapa 20 de La Vuelta a España 2026, "La Calahorra a Collado del Alguacil".</p>
+
+    <form>
+        <fieldset>
+            <legend>La Calahorra a Collado del Alguacil</legend>
+
+            <label for="p1">1. Número de la etapa (entre 1 y 21):</label>
+            <input type="number" id="p1" name="numero-etapa" min="1" max="21" />
+
+            <label for="p2">2. Fecha en la que se disputa la etapa:</label>
+            <input type="date" id="p2" name="fecha" min="2026-08-22" max="2026-09-13" />
+
+            <label for="p3">3. Ciudad o lugar de salida de la etapa:</label>
+            <select id="p3" name="salida">
+                <option value="">Seleccione una opción</option>
+                <option>Monaco</option>
+                <option>Gruissan-Aude</option>
+                <option>Andorra la Vella</option>
+                <option>Falset. Costa Daurada</option>
+                <option>Alcossebre</option>
+                <option>Vall d'Alba</option>
+                <option>Puçol</option>
+                <option>La Vila Joiosa/Villajoyosa</option>
+                <option>Alcaraz</option>
+                <option>Cartagena</option>
+                <option>Vera</option>
+                <option>Almuñécar</option>
+                <option>Jaén</option>
+                <option>Palma del Río</option>
+                <option>Cortegana</option>
+                <option>Dos Hermanas</option>
+                <option>El Puerto de Santa María</option>
+                <option>Vélez-Málaga</option>
+                <option>La Calahorra</option>
+                <option>Carrefour Granada</option>
+            </select>
+
+            <label for="p4">4. Ciudad o lugar de llegada de la etapa:</label>
+            <select id="p4" name="llegada">
+                <option value="">Seleccione una opción</option>
+                <option>Monaco</option>
+                <option>Manosque</option>
+                <option>Font Romeu</option>
+                <option>Andorra la Vella</option>
+                <option>Roquetes. Terres de l'Ebre</option>
+                <option>Castelló</option>
+                <option>Aramón Valdelinares</option>
+                <option>Xeraco</option>
+                <option>Alto de Aitana. Costa Blanca</option>
+                <option>Elche de la Sierra</option>
+                <option>Lorca</option>
+                <option>Calar Alto</option>
+                <option>Loja</option>
+                <option>Sierra de la Pandera</option>
+                <option>Córdoba</option>
+                <option>La Rábida. Palos de la Frontera</option>
+                <option>Sevilla</option>
+                <option>Jerez de la Frontera</option>
+                <option>Peñas Blancas. Estepona</option>
+                <option>Collado del Alguacil</option>
+                <option>Granada</option>
+            </select>
+
+            <fieldset>
+                <legend>5. Tipo de etapa:</legend>
+                <label for="p5-llana"><input type="radio" id="p5-llana" name="tipo-etapa" value="llana" /> Llana</label>
+                <label for="p5-media"><input type="radio" id="p5-media" name="tipo-etapa" value="media-montana" /> Media montaña</label>
+                <label for="p5-montana"><input type="radio" id="p5-montana" name="tipo-etapa" value="montana" /> Montaña</label>
+                <label for="p5-cri"><input type="radio" id="p5-cri" name="tipo-etapa" value="cri" /> Contrarreloj individual</label>
+                <label for="p5-cre"><input type="radio" id="p5-cre" name="tipo-etapa" value="cre" /> Contrarreloj por equipos</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>6. Hitos presentes en la etapa:</legend>
+                <label for="p6-puerto"><input type="checkbox" id="p6-puerto" name="hitos" value="puerto" /> Puerto de montaña</label>
+                <label for="p6-especial"><input type="checkbox" id="p6-especial" name="hitos" value="especial" /> Puerto categoría especial</label>
+                <label for="p6-sprint"><input type="checkbox" id="p6-sprint" name="hitos" value="sprint-intermedio" /> Sprint intermedio</label>
+                <label for="p6-sprintb"><input type="checkbox" id="p6-sprintb" name="hitos" value="sprint-bonificado" /> Sprint bonificado</label>
+                <label for="p6-sinhitos"><input type="checkbox" id="p6-sinhitos" name="hitos" value="sin-hitos" /> Sin hitos</label>
+            </fieldset>
+
+            <label for="p7">7. Valora la dureza de la etapa (1 a 10):</label>
+            <input type="range" id="p7" name="dureza" min="1" max="10" />
+
+            <label for="p8">8. Longitud de la etapa en kilómetros:</label>
+            <input type="number" id="p8" name="km" />
+
+            <label for="p9">9. Desnivel acumulado de la etapa en metros:</label>
+            <input type="number" id="p9" name="desnivel" />
+
+            <label for="p10">10. Describe brevemente esta etapa:</label>
+            <textarea id="p10" name="descripcion"></textarea>
+
+            <label for="nombre">Nombre del participante:</label>
+            <input type="text" id="nombre" name="usuario" />
+
+            <button type="submit">Enviar respuestas</button>
+        </fieldset>
+    </form>
+    </main>
+
+    <footer>
+        <p>Pelayo Mayordomo González</p>
+        <address>
+            <a href="mailto:UO300886@uniovi.es">UO300886@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

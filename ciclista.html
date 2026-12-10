@@ -1,0 +1,148 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Pelayo Mayordomo González" />
+    <meta name="description" content="Documento ciclista.html del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace al favicon-->
+    <link rel="icon" href="multimedia/favicon.png" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ciclista.html  -->
+    <header>
+        <h1><a href="index.html" title="Página de inicio del proyecto LaVuelta2026">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio del proyecto LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" aria-current="page" title="Datos personales y trayectoria del ciclista asignado">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo del ciclista asignado">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa 20 de La Vuelta 2026">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la etapa y generales de la carrera">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el contenido y la funcionalidad del sitio">Ayuda</a>
+        </nav>        
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona privada de administración de la base de datos">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+    
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>&gt;&gt;</li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+
+    <main>
+    <h2>David González López</h2>
+
+    <section>
+        <h3>Datos personales</h3>
+        <ul>
+            <li>David González López</li>
+            <li>21/02/1996</li>
+            <li>España (Fontiveros, Ávila)</li>
+            <li>Pinarello-Q36.5 Pro Cycling Team</li>
+            <li>Dorsal: 57</li>
+        </ul>       
+        <picture>
+            <source srcset="multimedia/DavidGonzalez_movil.png" media="(max-width: 768px)" width="323" height="220" />
+            <source srcset="multimedia/DavidGonzalez_tablet.png" media="(max-width: 1024px)" width="301" height="296" />
+            <img src="multimedia/DavidGonzalez.png" alt="Fotografía de David González López, ciclista del Pinarello-Q36.5 Pro Cycling Team" width="300" height="455" />
+        </picture>
+    </section>
+
+    <section>
+        <h3>Datos equipos</h3>
+        <ol>
+            <li>Pinarello-Q36.5 Pro Cycling Team (2026)</li>
+            <li>Q36.5 Pro Cycling Team (2025)</li>
+            <li>Caja Rural-Seguros RGA (2019-2024)</li>
+        </ol>
+    </section>
+
+    <section>
+        <h3>Temporada 2025</h3>
+        <table>
+            <tr>
+                <th id="th-dato" scope="col">Dato</th>
+                <th id="th-valor" scope="col">Valor</th>
+            </tr>
+            <tr>
+                <td headers="th-dato">Dorsal</td>
+                <td headers="th-valor">117</td>
+            </tr>
+            <tr>
+                <td headers="th-dato">Clasificación</td>
+                <td headers="th-valor">67</td>
+            </tr>
+            <tr>
+                <td headers="th-dato">Equipos</td>
+                <td headers="th-valor">3</td>
+            </tr>
+            <tr>
+                <td headers="th-dato">Victorias</td>
+                <td headers="th-valor">2</td>
+            </tr>
+            <tr>
+                <td headers="th-dato">Podiums</td>
+                <td headers="th-valor">7</td>
+            </tr>
+            <tr>
+                <td headers="th-dato">Maillots</td>
+                <td headers="th-valor">0</td>
+            </tr>            
+        </table>
+    </section>
+
+    <section>
+        <h3>Multimedia</h3>
+        <p>Equipo <a href="https://www.lavuelta.es/es/equipo/PQT/pinarello-q36-5-pro-cycling-team" title="Ficha oficial del equipo Pinarello-Q36.5 Pro Cycling Team en La Vuelta 2026">Pinarello-Q36.5 Pro Cycling Team</a> en la Vuelta Ciclista a España 2026.</p>
+        <video controls width="400" poster="multimedia/equipo-pinarello-poster.jpg">
+            <source src="multimedia/equipo-pinarello.webm" type="video/webm" />
+            <source src="multimedia/equipo-pinarello.mp4" type="video/mp4" />
+        </video>
+
+
+        <audio controls>
+            <source src="multimedia/equipo-pinarello-historia.mp3" type="audio/mpeg" />
+            <source src="multimedia/equipo-pinarello-historia.wav" type="audio/wav" />
+        </audio>
+    </section>
+    </main>
+
+    <footer>
+        <p>Pelayo Mayordomo González</p>
+        <address>
+            <a href="mailto:UO300886@uniovi.es">UO300886@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

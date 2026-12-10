@@ -1,0 +1,129 @@
+<!ELEMENT etapa (
+    nombre,
+    fecha,
+    longitud,
+    tiempoGanador,
+    velocidadMedia,
+    desnivel,
+    salida,
+    meta,
+    tipoEtapa,
+    referencias,
+    fotografias,
+    videos,
+    podcasts,
+    coordenadasSalida,
+    coordenadasMeta,
+    hitos,
+    puntosAnonimos,
+    clasificacionEtapa,
+    clasificacionGeneral,
+    clasificacionEquipos
+)>
+
+<!ATTLIST etapa
+    numero CDATA #REQUIRED
+>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT tiempoGanador (#PCDATA)>
+<!ELEMENT salida (#PCDATA)>
+<!ELEMENT meta (#PCDATA)>
+<!ELEMENT tipoEtapa (#PCDATA)>
+
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT velocidadMedia (#PCDATA)>
+<!ATTLIST velocidadMedia
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT referencias (referencia, referencia, referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT fotografias (foto+)>
+<!ELEMENT foto (#PCDATA)>
+
+<!ELEMENT videos (video+)>
+<!ELEMENT video (#PCDATA)>
+
+<!ELEMENT podcasts (podcast+)>
+<!ELEMENT podcast (#PCDATA)>
+
+<!ELEMENT coordenadasSalida
+    (longitudGeo, latitudGeo, altitud)>
+
+<!ELEMENT coordenadasMeta
+    (longitudGeo, latitudGeo, altitud)>
+
+<!ELEMENT longitudGeo (#PCDATA)>
+<!ATTLIST longitudGeo
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT latitudGeo (#PCDATA)>
+<!ATTLIST latitudGeo
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia
+    unidad CDATA #REQUIRED
+>
+
+<!ELEMENT hitos (puerto*, sprint*)>
+
+<!ELEMENT puerto (nombre, coordenadas)>
+<!ATTLIST puerto
+    categoria (primera|segunda|tercera|especial|bonificado)
+    #REQUIRED
+>
+
+<!ELEMENT sprint (nombre, coordenadas)>
+<!ATTLIST sprint
+    tipo (intermedio|bonificado)
+    #REQUIRED
+>
+
+<!ELEMENT coordenadas
+    (longitudGeo, latitudGeo, altitud, distancia)>
+
+<!ELEMENT puntosAnonimos (punto+)>
+
+<!ELEMENT punto
+    (longitudGeo, latitudGeo, altitud, distancia)>
+
+<!ATTLIST punto
+    nombre CDATA #IMPLIED
+>
+
+<!ELEMENT clasificacionEtapa (ciclista, ciclista, ciclista)>
+<!ELEMENT clasificacionGeneral (ciclista, ciclista, ciclista)>
+
+<!ELEMENT ciclista (#PCDATA)>
+<!ATTLIST ciclista
+    puesto CDATA #REQUIRED
+    diferencia CDATA #IMPLIED
+>
+
+<!ELEMENT clasificacionEquipos (equipo, equipo, equipo)>
+
+<!ELEMENT equipo (#PCDATA)>
+<!ATTLIST equipo
+    puesto CDATA #REQUIRED
+    diferencia CDATA #IMPLIED
+>

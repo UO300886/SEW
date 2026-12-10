@@ -1,0 +1,273 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Pelayo Mayordomo González */
+/*  Correo electrónico (uniovi): UO300886@uniovi.es */
+/*  Grupo de laboratorio: L4                 */
+/* ***************************************/
+
+/* Especificidad: 0,0,2 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Especificidad: 0,0,3 */
+section:has(picture) h3 {
+    flex-basis: 100%;
+}
+
+/* Especificidad: 0,0,3 */
+section:has(picture) picture {
+    order: 1;
+}
+
+/* Especificidad: 0,0,3 */
+section:has(picture) ul {
+    order: 2;
+    list-style: none;
+    padding-left: 0;
+}
+
+/* Especificidad: 0,0,2 */
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5em;
+}
+
+/* Especificidad: 0,0,2 */
+section:has(article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Especificidad: 0,0,3 */
+section:has(article) h3 {
+    grid-column: 1 / -1;
+}
+
+/* Especificidad: 0,0,1 */
+body {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+        "cabecera cabecera"
+        "migas herramientas"
+        "contenido contenido"
+        "pie pie";
+    min-height: 100vh;
+}
+
+/* Especificidad: 0,0,1 */
+body {
+    margin: 0;
+}
+
+/* Especificidad: 0,0,1 */
+header {
+    grid-area: cabecera;
+    padding: 1em 1.5em;
+}
+
+/* Especificidad: 0,0,2 */
+div:has(search) {
+    grid-area: herramientas;
+    justify-self: end;
+    align-self: center;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin: 0.5em 1.5em;
+}
+
+/* Especificidad: 0,0,1 */
+search {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    padding: 0.15em 0.3em;
+    border: 1px solid;
+    border-radius: 0.4em;
+}
+
+/* Especificidad: 0,0,2 */
+search img {
+    display: block;
+}
+
+/* Especificidad: 0,0,3 */
+div:has(search) a {
+    display: flex;
+    align-items: center;
+    gap: 0.3em;
+}
+
+/* Especificidad: 0,0,3 */
+div:has(search) + nav {
+    grid-area: migas;
+    align-self: center;
+    padding: 0.5em 1.5em;
+}
+
+/* Especificidad: 0,0,1 */
+main {
+    grid-area: contenido;
+    padding: 1em 1.5em;
+}
+
+/* Especificidad: 0,0,1 */
+footer {
+    grid-area: pie;
+    padding: 1em 1.5em;
+}
+
+/* Especificidad: 0,0,1 */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Especificidad: 0,0,1 */
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25em;
+}
+
+/* Especificidad: 0,0,2
+   Botón del menú para móviles: oculto en escritorio,
+   solo se muestra a partir de las media queries de tablet/móvil. */
+header > button {
+    display: none;
+}
+
+/* Especificidad: 0,0,3
+   Contenedor del mapa dinámico (Leaflet): necesita una altura explícita,
+   sino el mapa no se dibuja. */
+main > section > div {
+    height: 30em;
+}
+
+/* tabletas (ancho de ventana <= 1024px) */
+@media (max-width: 1024px) {
+
+    /* Especificidad: 0,0,2 */
+    section:has(article) {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr)*/
+    }
+
+    /* Especificidad: 0,0,1 (header) y 0,0,2 (div:has(search)) */
+    header, div:has(search) {
+        flex-direction: column;
+    }
+
+    /* Especificidad: 0,0,2 */
+    header nav {
+        display: none;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    /* Especificidad: 0,0,2 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none*/
+        margin-bottom: 0.5em;
+    }
+
+    /* Especificidad: 0,1,1 */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75em;
+    }
+}
+
+/* dispositivos móviles (ancho de ventana <= 768px) */
+@media (max-width: 768px) {
+
+    /* Especificidad: 0,0,2 */
+    section:has(article) {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr)*/
+    }
+
+    /* Especificidad: 0,0,2 */
+    header nav {
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original none*/
+        flex-direction: column;
+    }
+
+    /* Especificidad: 0,0,2 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original block*/
+        margin-bottom: 0.5em; /*ADVERTENCIA: redefinición de la propiedad con valor original 0.5em*/
+    }
+
+    /* Especificidad: 0,1,1 */
+    nav.abierto {
+        display: flex; /*ADVERTENCIA: redefinición de la propiedad con valor original flex*/
+        flex-direction: column; /*ADVERTENCIA: redefinición de la propiedad con valor original column*/
+        gap: 0.75em; /*ADVERTENCIA: redefinición de la propiedad con valor original 0.75em*/
+    }
+
+    /* Especificidad: 0,0,3 */
+    div:has(search) + nav {
+        display: none;
+    }
+
+    /* Especificidad: 0,0,3 */
+    main > section > div {
+        width: 100%;
+        height: 20em; /*ADVERTENCIA: redefinición de la propiedad con valor original 30em*/
+    }
+
+    /* Especificidad: 0,0,2 */
+    section > img, section > video {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Especificidad: 0,0,2 */
+    section a {
+        overflow-wrap: anywhere;
+    }
+
+    /* Especificidad: 0,0,3 */
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Especificidad: 0,0,2 */
+form > fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6em;
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* Especificidad: 0,0,3 */
+form > fieldset > fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Especificidad: 0,0,3 */
+form > fieldset > button {
+    align-self: center;
+    width: fit-content;
+}
