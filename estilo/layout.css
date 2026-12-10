@@ -168,8 +168,8 @@ main > section > div {
         grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr)*/
     }
 
-    /* Especificidad: 0,0,1 (header) y 0,0,2 (div:has(search)) */
-    header, div:has(search) {
+    /* Especificidad: 0,0,1 */
+    header {
         flex-direction: column;
     }
 
